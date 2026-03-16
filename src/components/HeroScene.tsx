@@ -1,3 +1,5 @@
+"use client";
+
 import { Canvas } from "@react-three/fiber";
 import { Float, PerspectiveCamera } from "@react-three/drei";
 import type { ReactNode } from "react";

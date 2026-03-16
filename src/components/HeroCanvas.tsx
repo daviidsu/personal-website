@@ -1,20 +1,16 @@
-import dynamic from "next/dynamic";
-import { Suspense } from "react";
+"use client";
 
-const Scene = dynamic(
-  () => import("./HeroScene").then((mod) => mod.HeroScene),
-  {
-    ssr: false,
-  },
-);
+import { Suspense } from "react";
+import { HeroScene } from "./HeroScene";
 
 export function HeroCanvas() {
   return (
     <div className="pointer-events-none absolute inset-0 -z-10">
       <Suspense fallback={null}>
-        <Scene />
+        <HeroScene />
       </Suspense>
     </div>
   );
 }
+
 
