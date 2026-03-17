@@ -1,13 +1,13 @@
 export const siteConfig = {
   name: "David Su",
-  title: "Engineer & Designer",
-  tagline: "Building thoughtful, playful experiences on the web.",
-  email: "you@example.com",
-  location: "Based on Earth · Remote-friendly",
+  title: "Software Engineer",
+  tagline: "A Computer Science student who loves to build, create, and learn.",
+  email: "davidsu422@gmail.com",
+  phone: "6506705695",
+  location: "Los Angeles/Bay Area",
   socials: {
-    github: "https://github.com/your-handle",
+    github: "https://github.com/daviidsu/",
     linkedin: "https://www.linkedin.com/in/your-handle",
-    twitter: "https://x.com/your-handle",
   },
 };
 

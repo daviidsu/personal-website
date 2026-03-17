@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #020617;
-  --foreground: #e5e7eb;
+  --background: #ffffff;
+  --foreground: #22577a; /* Baltic Blue */
 }
 
 @theme inline {
@@ -11,8 +11,14 @@
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 
-  --color-accent: #38bdf8;
-  --color-muted: #1f2937;
+  --color-baltic: #22577a;
+  --color-tropical: #38a3a5;
+  --color-mint-leaf: #57cc99;
+  --color-light-green: #80ed99;
+  --color-tea-green: #c7f9cc;
+
+  --color-accent: var(--color-tropical);
+  --color-muted: #eff6ff;
 }
 
 body {
@@ -20,6 +26,7 @@ body {
   color: var(--foreground);
   font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont,
     "SF Pro Text", sans-serif;
+  overflow-x: clip;
 }
 
 a {
