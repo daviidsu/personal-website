@@ -57,14 +57,6 @@ export default function ContactPage() {
                 LinkedIn
               </a>
             </li>
-            <li>
-              <a
-                href={siteConfig.socials.twitter}
-                className="text-baltic hover:text-tropical"
-              >
-                X / Twitter
-              </a>
-            </li>
           </ul>
         </div>
       </section>
